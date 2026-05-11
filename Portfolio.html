@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Abdul Manan Abbasi | Portfolio</title>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      background: #020617;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    nav h2 {
+      margin: 0;
+      color: #22c55e;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #22c55e;
+    }
+
+    /* HERO */
+    header {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(135deg, #1e293b, #020617);
+    }
+
+    header h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 18px;
+      color: #94a3b8;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: #22c55e;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #16a34a;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    /* SKILLS */
+    .skill-box span {
+      display: inline-block;
+      background: #1e293b;
+      margin: 8px;
+      padding: 10px 15px;
+      border-radius: 5px;
+    }
+
+    /* CARDS */
+    .card {
+      background: #1e293b;
+      margin: 15px auto;
+      padding: 20px;
+      max-width: 400px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    /* CONTACT */
+    .contact a {
+      display: inline-block;
+      margin-top: 10px;
+      color: #22c55e;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+    }
+  </style>
+
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <h2>Abdul Manan Abbasi</h2>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home">
+    <h1>Abdul Manan Abbasi</h1>
+    <p>Software Engineer | Frontend Developer</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate Web Developer experienced in building responsive 
+      and engaging websites and web applications. Skilled in HTML, CSS, 
+      JavaScript, React, Node.js, and WordPress. I focus on creating 
+      user-friendly and high-performance solutions.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skill-box">
+      <span>HTML/CSS</span>
+      <span>JavaScript</span>
+      <span>React JS</span>
+      <span>Bootstrap</span>
+      <span>WordPress</span>
+      <span>REST APIs</span>
+      <span>UI/UX Design</span>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <div class="card">
+      <h3>ZAM Software Solutions</h3>
+      <p>Internship (June 2023 - Sep 2023)</p>
+      <p>Worked on React JS & Android development.</p>
+    </div>
+
+    <div class="card">
+      <h3>Octalogics</h3>
+      <p>Frontend / WordPress Developer</p>
+      <p>Developed responsive websites and managed content.</p>
+    </div>
+
+    <div class="card">
+      <h3>Direct Marketing Group</h3>
+      <p>Web Developer</p>
+      <p>Worked on UI design and website optimization.</p>
+    </div>
+
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+      <h3>Nest Grocery Store</h3>
+      <p>E-commerce website with cart & checkout system.</p>
+    </div>
+
+    <div class="card">
+      <h3>Food Website (Octalogic)</h3>
+      <p>Recipe platform with blogs & food photography.</p>
+    </div>
+
+    <div class="card">
+      <h3>React Top Scorers App</h3>
+      <p>API-based football stats application.</p>
+    </div>
+
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <h2>Education</h2>
+    <p><strong>BS Software Engineering</strong> – PMAS Arid University (2019–2023)</p>
+    <p><strong>FSC Pre-Engineering</strong> – Punjab Group of Colleges (2017–2019)</p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>📞 0344-5882766</p>
+    <p>📧 manan5121722@gmail.com</p>
+    <p>📍 Rawalpindi, Pakistan</p>
+
+    <a href="https://www.linkedin.com/" target="_blank">LinkedIn Profile</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Abdul Manan Abbasi</p>
+  </footer>
+
+</body>
+</html>
